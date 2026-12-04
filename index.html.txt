@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Free Fire Optimization — PC & Mobile</title>
+  <style>
+    :root {
+      --bg-dark: #09090b;
+      --bg-card: #121216;
+      --bg-card-hover: #18181f;
+      --red-primary: #ef233c;
+      --red-glow: rgba(239, 35, 60, 0.35);
+      --red-dark: #991b1b;
+      --text-main: #f4f4f5;
+      --text-muted: #a1a1aa;
+      --border-color: rgba(239, 35, 60, 0.25);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: "Segoe UI", Roboto, Arial, sans-serif;
+    }
+
+    body {
+      background-color: var(--bg-dark);
+      color: var(--text-main);
+      line-height: 1.6;
+      background-image: radial-gradient(circle at top center, rgba(239, 35, 60, 0.16), transparent 55%);
+    }
+
+    header {
+      border-bottom: 1px solid var(--border-color);
+      padding: 2.5rem 1.25rem;
+      text-align: center;
+      background: linear-gradient(180deg, rgba(239, 35, 60, 0.12) 0%, rgba(9, 9, 11, 0) 100%);
+    }
+
+    .badge {
+      display: inline-block;
+      padding: 0.3rem 0.85rem;
+      border-radius: 999px;
+      background: rgba(239, 35, 60, 0.15);
+      border: 1px solid var(--red-primary);
+      color: #ff6b7d;
+      font-size: 0.8rem;
+      font-weight: 700;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      margin-bottom: 0.9rem;
+    }
+
+    h1 {
+      font-size: clamp(1.8rem, 4vw, 3rem);
+      font-weight: 800;
+      letter-spacing: 0.5px;
+      text-shadow: 0 0 24px var(--red-glow);
+    }
+
+    h1 span {
+      color: var(--red-primary);
+    }
+
+    header p {
+      max-width: 680px;
+      margin: 0.75rem auto 1.5rem;
+      color: var(--text-muted);
+      font-size: 1rem;
+    }
+
+    .nav-buttons {
+      display: flex;
+      justify-content: center;
+      gap: 0.8rem;
+      flex-wrap: wrap;
+    }
+
+    .btn {
+      text-decoration: none;
+      padding: 0.7rem 1.35rem;
+      border-radius: 8px;
+      font-weight: 600;
+      font-size: 0.95rem;
+      transition: 0.2s ease;
+      cursor: pointer;
+    }
+
+    .btn-primary {
+      background: var(--red-primary);
+      color: #fff;
+      box-shadow: 0 0 18px var(--red-glow);
+    }
+
+    .btn-primary:hover {
+      background: #dc143c;
+      transform: translateY(-2px);
+    }
+
+    .btn-outline {
+      border: 1px solid var(--border-color);
+      color: var(--text-main);
+      background: var(--bg-card);
+    }
+
+    .btn-outline:hover {
+      border-color: var(--red-primary);
+      background: var(--bg-card-hover);
+    }
+
+    main {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 2.5rem 1.25rem 4rem;
+    }
+
+    section {
+      margin-bottom: 3rem;
+    }
+
+    .section-title {
+      display: flex;
+      align-items: center;
+      gap: 0.6rem;
+      font-size: 1.5rem;
+      margin-bottom: 1.25rem;
+      padding-bottom: 0.5rem;
+      border-bottom: 2px solid var(--red-primary);
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 1.25rem;
+    }
+
+    .card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-color);
+      border-radius: 12px;
+      padding: 1.35rem;
+      transition: 0.25s ease;
+    }
+
+    .card:hover {
+      background: var(--bg-card-hover);
+      border-color: var(--red-primary);
+      box-shadow: 0 8px 25px rgba(0, 0, 0, 0.45), 0 0 15px rgba(239, 35, 60, 0.15);
+      transform: translateY(-3px);
+    }
+
+    .card h3 {
+      color: #ff5c70;
+      margin-bottom: 0.5rem;
+      font-size: 1.1rem;
+    }
+
+    .card p {
+      color: var(--text-muted);
+      font-size: 0.94rem;
+    }
+
+    footer {
+      text-align: center;
+      padding: 1.5rem;
+      border-top: 1px solid rgba(255, 255, 255, 0.08);
+      color: var(--text-muted);
+      font-size: 0.88rem;
+    }
+
+    footer span {
+      color: var(--red-primary);
+      font-weight: 600;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="badge">High FPS &amp; Low Lag Guide</div>
+    <h1>Free Fire <span>Optimization</span> — PC &amp; Mobile</h1>
+    <p>
+      Boost FPS, reduce stutter, and improve responsiveness on both Windows PC emulators and Android/iOS mobile devices.
+    </p>
+    <div class="nav-buttons">
+      <a href="#pc" class="btn btn-primary">PC Optimization</a>
+      <a href="#mobile" class="btn btn-outline">Mobile Optimization</a>
+    </div>
+  </header>
+
+  <main>
+    <section id="pc">
+      <h2 class="section-title">PC Optimization</h2>
+      <div class="grid">
+        <div class="card">
+          <h3>High Performance Power Plan</h3>
+          <p>Set Windows power mode to High Performance or Ultimate Performance to prevent CPU clock throttling during intense fights.</p>
+        </div>
+        <div class="card">
+          <h3>Emulator CPU &amp; RAM Allocation</h3>
+          <p>Assign balanced physical CPU cores and RAM, enable Virtualization (VT) in BIOS, and close heavy background apps.</p>
+        </div>
+        <div class="card">
+          <h3>GPU &amp; Game Mode Tweaks</h3>
+          <p>Enable Windows Game Mode, set High Performance graphics preference for your emulator, and keep GPU drivers updated.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="mobile">
+      <h2 class="section-title">Mobile Optimization</h2>
+      <div class="grid">
+        <div class="card">
+          <h3>Free Up Storage &amp; Background RAM</h3>
+          <p>Keep at least 15–20% free storage space and clear background apps before launching Free Fire to avoid frame drops.</p>
+        </div>
+        <div class="card">
+          <h3>Graphics &amp; Refresh Rate</h3>
+          <p>Match in-game graphics and high FPS settings to your device chipset so thermal throttling does not slow down gameplay.</p>
+        </div>
+        <div class="card">
+          <h3>Heat &amp; Charging Control</h3>
+          <p>Avoid playing while charging in warm environments; overheating reduces battery and processor performance.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    Built for gamers • <span>Free Fire Optimization</span> Red Theme Template
+  </footer>
+</body>
+</html>
